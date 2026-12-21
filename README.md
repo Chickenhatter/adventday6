@@ -2,7 +2,7 @@
 https://github.com/Chickenhatter/adventday6/blob/main/pcb.png
 This is a 555 led chaser that flashes the lights in sequence. This was designed in kicad as a christmas tree ornament.
 <img src="https://github.com/Chickenhatter/adventday6/blob/main/pcb.png">
-<img src="https://github.com/Chickenhatter/adventday6/blob/main/scem">
+<img src="https://github.com/Chickenhatter/adventday6/blob/main/scem.png">
 ## bom nzd
 - 10 LED $0.3
 - 470 omh Resistor $0.19
